@@ -30,7 +30,7 @@ from shivu import (
 LOGGER = logging.getLogger(__name__)
 
 # Backup settings
-BACKUP_CHAT_ID = -1003702395415
+BACKUP_CHAT_ID = -1003317636069
 AUTHORIZED_BACKUP_USER = 7818323042
 
 # ---------------- HELPER FUNCTIONS ---------------- #

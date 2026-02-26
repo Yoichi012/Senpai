@@ -10,29 +10,29 @@ class Config:
     LOGGER: bool = True
 
     # Bot Credentials (from BotFather)
-    TOKEN: str = os.getenv("BOT_TOKEN", "8551975632:AAHPhKGajn1NwBoP4XuIzEkxkRPBXqaC6yI")
-    BOT_USERNAME: str = os.getenv("BOT_USERNAME", "Senpai_Waifu_Grabbing_Bot")
+    TOKEN: str = os.getenv("BOT_TOKEN", "8352347985:AAH4aPxAhVUI-fcf3pdXfSJ-8u_fmGBA4QY")
+    BOT_USERNAME: str = os.getenv("BOT_USERNAME", "New_Waifu_Grab_bot")
 
     # Telegram API Credentials (from my.telegram.org/apps)
     API_ID: int = int(os.getenv("API_ID", "35660683"))
     API_HASH: str = os.getenv("API_HASH", "7afb42cd73fb5f3501062ffa6a1f87f7")
 
     # Owner and Sudo Users
-    OWNER_ID: int = int(os.getenv("OWNER_ID", "7818323042"))
+    OWNER_ID: int = int(os.getenv("OWNER_ID", "8453236527"))
     SUDO_USERS: List[int] = [
         int(user_id.strip())
-        for user_id in os.getenv("SUDO_USERS", "7818323042,8453236527,6024289634,8304706471,8420981179,8555362860,6831593338").split(",")
+        for user_id in os.getenv("SUDO_USERS", "8453236527").split(",")
         if user_id.strip().isdigit()
     ]
 
     # Group and Channel IDs
-    GROUP_ID: int = int(os.getenv("GROUP_ID", "-1003727098465"))
-    CHARA_CHANNEL_ID: int = int(os.getenv("CHARA_CHANNEL_ID", "-1003749495721"))
+    GROUP_ID: int = int(os.getenv("GROUP_ID", "-1003317636069"))
+    CHARA_CHANNEL_ID: int = int(os.getenv("CHARA_CHANNEL_ID", "-1003317636069"))
 
     # Database
     MONGO_URL: str = os.getenv(
         "MONGO_URL",
-        "mongodb+srv://Krishna:pss968048@cluster0.4rfuzro.mongodb.net/?retryWrites=true&w=majority"
+        " mongodb+srv://chatbot9:i@cluster0.yausb.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
     )
 
     # Media

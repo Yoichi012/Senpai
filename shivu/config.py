@@ -46,8 +46,8 @@ class Config:
     ]
 
     # Community Links
-    SUPPORT_CHAT: str = os.getenv("SUPPORT_CHAT", "THE_DRAGON_SUPPORT")
-    UPDATE_CHAT: str = os.getenv("UPDATE_CHAT", "Senpai_Updates")
+    SUPPORT_CHAT: str = os.getenv("SUPPORT_CHAT", "xjjdjdjdhe")
+    UPDATE_CHAT: str = os.getenv("UPDATE_CHAT", "xjjdjdjdhe")
 
     @classmethod
     def validate(cls) -> None:
